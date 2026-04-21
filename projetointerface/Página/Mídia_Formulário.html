@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images-removebg-preview-_1_.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Mídia e Formulário</title>
+</head>
+
+<body>
+    <center>
+        <h1>Experiência de Viagem</h1>
+        <h2>Vídeo, áudio e formulário interativo</h2>
+    </center>
+    <video src="video brasil.mp4" width="560" controls></video>
+    <h2>Formulário</h2>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Dados pessoais</legend>
+            <p>Nome: <input type="text" name="nome" placeholder="Escreva seu nome" size="50" required></p>
+            <p>Telefone: <input type="tel" name="telefone" placeholder="(00)00000-0000" maxlength="14"></p>
+            <p>Data de Nascimento: <input type="date" name="data"></p>
+            <p>Email: <input type="email" name="email" placeholder="Insira o email" required></p>
+            <p>Idade: <input type="number" name="idade"></p>
+            <p>Comentários:</p>
+            <textarea name="comentarios"></textarea>
+            <legend>Preferências de viagem</legend>
+            <p>Estado de Nascimento:</p>
+            <input type="radio" name="estado" value="DF" required> DF<br>
+            <input type="radio" name="estado" value="GO"> GO<br>
+            <input type="radio" name="estado" value="MG"> MG<br>
+            <input type="radio" name="estado" value="BA"> BA<br>
+            <input type="radio" name="estado" value="SP"> SP<br>
+            <br>
+            <p>Tenho interesse em viajar para:</p>
+            <select name="destino">
+                <option value="">Selecione</option>
+                <option value="Praia de Pipa">Praia de Pipa</option>
+                <option value="Lençois Maranhenses">Lençóis Maranhenses</option>
+                <option value="Curitiba">Curitiba</option>
+                <option value="Gramado">Gramado</option>
+                <option value="Fortaleza">Fortaleza</option>
+            </select>
+            <br><br>
+            <p><input type="checkbox" name="termos" required> Aceito os termos</p>
+            <p><input type="checkbox" name="turismo"> Concordo com os termos de Turismo</p>
+            <p><input type="checkbox" name="normas"> Aceito as normas</p>
+        <br>
+        <input type="reset" value="Limpar">
+        <input type="submit" value="Enviar">
+        </fieldset>
+    </form>
+    <br>
+    <a href="index.html">Voltar à página principal</a>
+</body>
+
+</html>
